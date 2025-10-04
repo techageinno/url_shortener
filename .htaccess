@@ -1,0 +1,9 @@
+# Enable RewriteEngine
+RewriteEngine On
+
+# Ignore existing files and folders
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Rewrite short codes to shortener.php
+RewriteRule ^([A-Za-z0-9]{6})$ shortener.php?code=$1 [L]
