@@ -30,8 +30,8 @@ project-folder/
 
 
 ## ⚙️ Installation
-1. **Clone or download** this project into your server root:
-   git clone https://github.com/yourusername/url-shortener.git
+1. ** download** this project into your server root:
+   https://tinyurl.com/nhc4xhtw
 
 2. **Create Database**
 
